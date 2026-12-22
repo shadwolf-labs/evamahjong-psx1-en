@@ -186,3 +186,19 @@
 - 2026-12-21: opening movie OPEN1.STR subtitled (tools/moviesubs.py, script/en/movies.tsv, DECISIONS 38) and its
   Japanese title card replaced. Seen in Redux (captures/open14). test_pics14 = everything. DuckStation: given to
   the user to watch (the automated DuckStation run would take over their window).
+
+## 2026-12-21 - v1.0 released (user: "go ahead and release as v1.0")
+- tools/release.py adapted (title = Redump name "...Nakamatachi (Japan)", Redump sums, insert/build_disc calls).
+  Patch 9.5 MB, checked by applying it to the original; patched disc CRC32 A9EB0141, booted in Redux (opening
+  subtitles, English title card, title screen).
+- Before publishing: the Japanese columns of script/en/credits.tsv and movies.tsv moved to script/ja (not in git);
+  credits.tsv got a "person" column instead (pics_en no longer reads Japanese); the movie title card takes its
+  heart from BTITLE (work/pics) instead of an extracted movie frame. Rebuild checked identical before the heart
+  change. Local paths with the PC user name replaced by relative ones.
+- GitHub: https://github.com/shadwolf-labs/evamahjong-psx1-en (main, commit "English translation v1.0"), release
+  v1.0 with Shin.Seiki.Evangelion.-.Eva.to.Yukai.na.Nakamatachi.Japan.English.1.0.xdelta (sha256 5d425935...).
+- Redump re-check: redump.org answers scripts with its error page (http and https), so the start-of-project check
+  against the libretro mirror of the Redump DAT stands (NOTES.md).
+- Clean-up (user: "clean up any unneeded files, keep the patched game"): deleted test_pics14, captures/,
+  work/movie_open1, work/audio, work/pics_en, work/release. Kept: the original .bin/.cue, "patched game/" (patched
+  .bin/.cue, the .xdelta, checksums.txt), and work/disc, work/bind, work/pics, work/asr (needed to rebuild).
