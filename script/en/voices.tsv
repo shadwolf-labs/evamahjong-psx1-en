@@ -1,0 +1,538 @@
+clip	speaker	en	note
+ANA_01	Announcer	Gainax Mahjong Tournament,\nRound 1, now beginning.\pPlayers, please come to\nthe players' reception desk.	
+ANA_02	Announcer	Gainax Mahjong Tournament,\nRound 2, now beginning.\pPlayers, please come to\nthe players' reception desk.	
+ANA_03	Announcer	Gainax Mahjong Tournament,\nRound 3, now beginning.\pPlayers, please come to\nthe players' reception desk.	
+ANA_04	Announcer	Gainax Mahjong Tournament,\nSemifinal, now beginning.\pPlayers, please come to\nthe players' reception desk.	
+ANA_05	Announcer	Gainax Mahjong Tournament,\nFinal, now beginning.\pPlayers, please come to\nthe players' reception desk.	
+GA001	Shinji	Um... Ready!	
+GA002	Shinji	Maybe I'll call...\nReady!	
+GA003	Shinji	I mustn't run away...\nI mustn't run away. Ready!	
+GA004	Shinji	Pong!	
+GA005	Shinji	Um... Kong!	
+GA006	Shinji	Oh, that one... Chow!	
+GA007	Shinji	Oh! Self-draw!	
+GA008	Shinji	Um, that one... Win!	
+GA009	Shinji	Even I can take a loss\nthis small.	
+GA010	Shinji	Here are your points.	
+GA011	Shinji	I'm no good...	
+GA012	Shinji	Just my luck...	
+GA013	Shinji	I never even wanted to\nplay mahjong anyway.	
+GA014	Shinji	Hm, a pretty cheap hand.	
+GA015	Shinji	Was that... okay?	
+GA016	Shinji	Even I can do it!	
+GA017	Shinji	I'm... I'm so happy!	
+GA018	Shinji	Even I made a great hand!\nI have to keep it up.	
+GA019	Shinji	A-a Limit Hand? I'm happy,\nbut I don't know what to do!	
+GA020	Shinji	Um... any time now...	
+GA021	Shinji	Are you done yet?	
+GA022	Shinji	Um, my turn never seems\nto come around...	
+GB001	Rei	Ready!	
+GB002	Rei	Ready!	
+GB003	Rei	Ready! I'm behind, I see.	
+GB004	Rei	Pong!	
+GB005	Rei	Kong!	
+GB006	Rei	Chow!	
+GB007	Rei	Self-draw!	
+GB008	Rei	Win!	
+GB009	Rei	Here. Your points.	
+GB010	Rei	Here. Your points.	
+GB011	Rei	What is a Big Hand?	
+GB012	Rei	My points are running out.	
+GB013	Rei	What is a Limit Hand?	
+GB014	Rei	I won.	
+GB015	Rei	My points keep increasing.	
+GB016	Rei	A Big Hand.	
+GB017	Rei	So a Double Hand gives you\nlots of points.	
+GB018	Rei	I'm... happy.	
+GB019	Rei	So this is a Limit Hand.	
+GB020	Rei	Not yet...?	
+GB021	Rei	You're slow.	
+GB022	Rei	Hurry and discard.	
+GC001	Asuka	Here I go! Ready!	
+GC002	Asuka	I can't lose! Ready!	
+GC003	Asuka	Ugh, I've had it with this!\nReady!	
+GC004	Asuka	Pong!	
+GC005	Asuka	Kong!	
+GC006	Asuka	Chow!	
+GC007	Asuka	All right! Self-draw!	
+GC008	Asuka	That's the one! Win!	
+GC009	Asuka	How lame! Unbelievable!	
+GC010	Asuka	Winning with a hand like\nthat? Aren't you ashamed?	
+GC011	Asuka	Hah! Don't get cocky over\nsomething this small!	
+GC012	Asuka	You're not even that good.\nHow stupid!	
+GC013	Asuka	A Limit Hand... and I couldn't\ndo a thing!	
+GC014	Asuka	Tch. Winning with this is\nhardly worth it.	
+GC015	Asuka	How's that? Pretty good\nhand, huh?	
+GC016	Asuka	Ha... ne... man!	
+GC017	Asuka	Yes! This one's gonna\ncost you!	
+GC018	Asuka	Heh heh. See? You can't\nbeat me!	
+GC019	Asuka	I'm amazing! I'm swooning\nover myself!	
+GC020	Asuka	Hey, are you done yet?	
+GC021	Asuka	Argh! This is so irritating!	
+GC022	Asuka	Agonizing this long?\nAre you an idiot?	
+GD001	Misato	Ready!	
+GD002	Misato	Let this one through!\nReady!	unsure: models split between doushite/soshite/tooshite ("let it through"); took the mahjong reading
+GD003	Misato	I'm not done yet! Ready!	
+GD004	Misato	That one! Pong!	
+GD005	Misato	Kong!	
+GD006	Misato	Chow!	
+GD007	Misato	Self-draw! Lucky!	
+GD008	Misato	All right! Win!	
+GD009	Misato	Oh, a cheap hand.	
+GD010	Misato	Oops, this could be\na little bad.	
+GD011	Misato	A Big Hand? Ouch!	
+GD012	Misato	This is really bad.	
+GD013	Misato	Oh, they got me. I'm\ndown for the count.	
+GD014	Misato	Oops, I won with a\ncheap hand.	
+GD015	Misato	Well, that'll do.	
+GD016	Misato	Heh heh. A Big Hand\nfeels great!	
+GD017	Misato	All right! I can win this!	
+GD018	Misato	Looks like I've still\ngot it!	
+GD019	Misato	I did it! Limit Hand!	
+GD020	Misato	Ahh, this tea is good.	
+GD021	Misato	Not yet?	
+GD022	Misato	This is kinda boring.	
+GE001	Nadia	Ready!	
+GE002	Nadia	This is boring! Ready!	
+GE003	Nadia	Blue Water, help me!\nReady!	
+GE004	Nadia	Pong!	
+GE005	Nadia	Kong!	
+GE006	Nadia	Chow!	
+GE007	Nadia	Self-draw!	
+GE008	Nadia	Win!	
+GE009	Nadia	Well, this much is fine.	
+GE010	Nadia	Aw, what bad luck.	
+GE011	Nadia	No way! I hate this!	
+GE012	Nadia	I hate this! Jean, do\nsomething!	unsure: models hear "jaa" (so); read as "Jean" from context
+GE013	Nadia	I quit!	
+GE014	Nadia	I'm so happy!	
+GE015	Nadia	I hope I keep winning\nlike this.	
+GE016	Nadia	I did it, Jean! Big Hand!	
+GE017	Nadia	Yay! I'm on cloud nine!	
+GE018	Nadia	It's a Triple Hand!	
+GE019	Nadia	Jean, look, look!\nA Limit Hand!	unsure: models hear "jaa"/"chan"; read as "Jean" from context
+GE020	Nadia	You're slow.	
+GE021	Nadia	Don't think so hard.	
+GE022	Nadia	I can't stand it anymore!	
+GF001	Jean	Ready!	
+GF002	Jean	If this one gets through...\nReady!	
+GF003	Jean	Secret weapon! Go, Mahjong\nMachine No. 46! Ready!	
+GF004	Jean	All right! Pong!	
+GF005	Jean	Kong!	
+GF006	Jean	Chow!	
+GF007	Jean	Mahjong Machine No. 56,\nSelf-draw!	
+GF008	Jean	Mahjong Machine No. 83,\nWin!	
+GF009	Jean	Aw, just my luck.	
+GF010	Jean	Mahjong Machine No. 64,\npull yourself together!	
+GF011	Jean	H-Big Hand...\nThey got me...	
+GF012	Jean	Nooo!	
+GF013	Jean	A Limit Hand...\nM-my points...	unsure: models hear 100-man/yaku-man; yakuman by the slot
+GF014	Jean	Hmm, this is tough...	
+GF015	Jean	Well, I guess that'll do.	
+GF016	Jean	Yahoo! Nadia, a Big Hand!	
+GF017	Jean	Yahoo! Double Hand!	
+GF018	Jean	Training with the mahjong\nmachine paid off!	
+GF019	Jean	Nadia, a Limit Hand!\nPretty great, huh?	
+GF020	Jean	Well, it pays to think\nit through.	
+GF021	Jean	Can't decide what to\ndiscard?	
+GF022	Jean	Not yet, huh...?	
+GG001	Marie	Ready!	
+GG002	Marie	Marie says ready!	
+GG003_K	King	Rrowr! Rrowr!	
+GG003_M	Marie	Rawr! Rawr!	
+GG004	Marie	Marie calls pong!	
+GG005	Marie	Marie calls kong!	
+GG006	Marie	Marie calls chow!	
+GG007	Marie	Yay! Self-draw!	
+GG008	Marie	Yay! Win!	unsure: models hear "iranda"/"dandan"; ron by the slot
+GG009	Marie	This much is nothing\nfor Marie!	
+GG010	Marie	Marie's still fine!\nRight, King?	
+GG011	Marie	King, they got a Big Hand!\nThis is no fun!	
+GG012	Marie	You're picking on Marie!	
+GG013	Marie	Waaah! Not a Limit Hand!	unsure: mostly a wail, words unclear; meaning guessed from the slot (yakuman dealt in)
+GG014	Marie	Marie's so happy!	
+GG015	Marie	Yay! Lots of points!	
+GG016	Marie	King! A Big Hand is\nawesome!	
+GG017	Marie	Hooray! Marie's strong!	unsure: first word heard as "majei"/"banjei"; took "banzai"
+GG018	Marie	King! Marie got a\nTriple Hand!	
+GG019	Marie	Marie's a genius!\nRight, King?	unsure: end heard as "deeting"; took "ne, King"
+GG019K	King	Rrowr!	
+GG020	Marie	Hey, not yet?	
+GG021	Marie	Marie's tired.	
+GG022	Marie	Marie's hungry. Aren't\nyou, King?	
+GH001	Noriko	Ready!	
+GH002	Noriko	Here goes! Ready!	
+GH003	Noriko	Hah! Lightning Ready!	
+GH004	Noriko	That one! Pong!	
+GH005	Noriko	All right! Kong!	
+GH006	Noriko	That one! Chow!	
+GH007	Noriko	Lightning Self-draw!	
+GH008	Noriko	Hehe! Win!	
+GH009	Noriko	Heh, that's nothing!	
+GH010	Noriko	Uh-oh, this is bad...	
+GH011	Noriko	Ouch! They got me!	
+GH012	Noriko	Ugh, the worst...	
+GH013	Noriko	I hate this... Maybe I\njust don't have any talent.	
+GH014	Noriko	Okay! I'll do my best!	
+GH015	Noriko	Hehe, this is going\npretty well.	
+GH016	Noriko	I did it! Big Hand!	
+GH017	Noriko	I did it! Double Hand!	
+GH018	Noriko	Amazing! Coach,\nI did it!	
+GH019	Noriko	Smith, Papa, I did it!\nLimit Hand!	
+GH020	Noriko	Whew, this is pretty\ntiring.	
+GH021	Noriko	This is kind of boring.	
+GH022	Noriko	Come on, hurry up!	
+GI001	Jung	Don't get in my way!\nReady!	
+GI002	Jung	The real game starts now!\nReady!	
+GI003	Jung	Jacobini Meteor Ready!	
+GI004	Jung	Pong!	
+GI005	Jung	Kong!	
+GI006	Jung	Chow!	
+GI007	Jung	Jacobini Meteor Self-draw!	
+GI008	Jung	Here it is! Win!	
+GI009	Jung	Oh, that's nothing!	
+GI010	Jung	Tch, you got me.	
+GI011	Jung	You're pretty good.	
+GI012	Jung	Don't you dare look\ndown on me!	
+GI013	Jung	A Limit Hand...	
+GI014	Jung	This isn't all I've got!	
+GI015	Jung	Well, this seems about\nright.	
+GI016	Jung	Ahaha! How's that?\nGive up yet?	
+GI017	Jung	How's that? Amazing, huh?	
+GI018	Jung	And I'm not done!\nLimit Hand next!	
+GI019	Jung	Finally, a Limit Hand.\nWhew, I'm tired.	
+GI020	Jung	This is annoying. Hurry\nup and discard, will you?	
+GI021	Jung	I have a short temper,\nyou know.	
+GI022	Jung	Making me wait this long,\nyour hand must be great.	
+GJ001	Kazumi	Ready!	
+GJ002	Kazumi	Ready! This is easy.	
+GJ003	Kazumi	Ready!	
+GJ004	Kazumi	I'll take that. Pong!	
+GJ005	Kazumi	Oh my. Kong!	
+GJ006	Kazumi	Allow me to call. Chow!	
+GJ007	Kazumi	Allow me... Self-draw!	
+GJ008	Kazumi	That one. Win!	
+GJ009	Kazumi	Hehe, I'm fine.	
+GJ010	Kazumi	Oh, not bad.	
+GJ011	Kazumi	Heh. It's only beginning.	
+GJ012	Kazumi	Coach!	
+GJ013	Kazumi	I can't go on...	
+GJ014	Kazumi	Hehe, I'm not done yet.	
+GJ015	Kazumi	Oh, please don't be\nsurprised by this much.	
+GJ016	Kazumi	This feels good.	
+GJ017	Kazumi	How about that?	
+GJ018	Kazumi	A Triple Hand! Even I'm\nsurprised.	
+GJ019	Kazumi	A Limit Hand. How lovely.	
+GJ020	Kazumi	Hehe, having trouble\ndeciding?	
+GJ021	Kazumi	My, this is taking a while.	
+GJ022	Kazumi	Isn't it about time\nyou decided?	
+GK001	Coach	Ready!	
+GK002	Coach	Ready! I'm not done yet.	
+GK003	Coach	If not now, when? Ready!	
+GK004	Coach	Right! Pong!	
+GK005	Coach	That's a set! Kong!	
+GK006	Coach	Chow!	
+GK007	Coach	Self-draw!	
+GK008	Coach	Win!	
+GK009	Coach	I can't be satisfied\nwith this little.	
+GK010	Coach	Hmm, not bad at all.	
+GK011	Coach	A Big Hand, huh!	
+GK012	Coach	That one hurt.	
+GK013	Coach	Takaya, Amano...\nI leave the rest to you.	
+GK014	Coach	Hmph. It's just beginning.	
+GK015	Coach	That's not the extent\nof my skill.	
+GK016	Coach	All right, I'm warming up.	
+GK017	Coach	Right. Now the real\ngame begins.	
+GK018	Coach	Hmph. I may be in first\nplace now.	
+GK019	Coach	Takaya, Amano, Jung, watch\nclosely. A Limit Hand.	
+GK020	Coach	Hurry up!	
+GK021	Coach	Too slow!	
+GK022	Coach	That's enough! Think of\nthose who are waiting!	
+GL001	Ritsuko	Oh my. Ready! Sorry.	
+GL002	Ritsuko	Ready, I think.	
+GL003	Ritsuko	Everyone's so strong.\nReady!	
+GL004	Ritsuko	Pong!	
+GL005	Ritsuko	Oh, I can call kong.	
+GL006	Ritsuko	Chow!	
+GL007	Ritsuko	Self-draw!	
+GL008	Ritsuko	Oh, that's my win.\nThank you.	
+GL009	Ritsuko	Oh dear...	
+GL010	Ritsuko	Hmm, a miscalculation.	
+GL011	Ritsuko	Oh, a Big Hand? Here are\nyour points.	
+GL012	Ritsuko	Oh dear, that hurts.	
+GL013	Ritsuko	A Limit Hand? That's rough.	
+GL014	Ritsuko	Well, a reasonable win.	
+GL015	Ritsuko	Don't let your guard\ndown.	
+GL016	Ritsuko	Oh my, what a surprise.\nA Big Hand.	
+GL017	Ritsuko	Mmm, the coffee's good.	
+GL018	Ritsuko	Hmhm. I'm in first now,\nI suppose?	
+GL019	Ritsuko	A Limit Hand. I suppose I\nhave Mother to thank.	
+GL020	Ritsuko	This is taking awfully\nlong.	
+GL021	Ritsuko	What a waste of time.	
+GL022	Ritsuko	Time isn't infinite, you\nknow. Enough already.	
+GM001	Gendo	Ready!	
+GM002	Gendo	Still going strong.\nReady!	
+GM003	Gendo	Not good. Ready!	
+GM004	Gendo	Pong!	
+GM005	Gendo	Kong!	
+GM006	Gendo	Chow!	
+GM007	Gendo	Self-draw!	
+GM008	Gendo	Win!	
+GM009	Gendo	Naive...	
+GM010	Gendo	Not good enough...	
+GM011	Gendo	It's only beginning.	
+GM012	Gendo	Hmph. Is that all?	
+GM013	Gendo	A Limit Hand. Well played.	
+GM014	Gendo	Heh. Not good enough yet.	
+GM015	Gendo	Naive...	
+GM016	Gendo	A Big Hand...	
+GM017	Gendo	Can I push further?	
+GM018	Gendo	Hmph. Child's play.	
+GM019	Gendo	A Limit Hand. A big one.	
+GM020	Gendo	Slow...	
+GM021	Gendo	Not yet?	
+GM022	Gendo	That's enough.\nMake your move.	
+GN001	Shirotsugu?	Ready!	
+GN002	Shirotsugu?	Time to call ready, I think.	
+GN003	Shirotsugu?	Hmm, I'm in a bind.\nReady, for now.	
+GN004	Shirotsugu?	Pong!	
+GN005	Shirotsugu?	Looks like a kong.	
+GN006	Shirotsugu?	Chow, I suppose.	
+GN007	Shirotsugu?	Oh? Self-draw.	
+GN008	Shirotsugu?	All right, I win!	
+GN009	Shirotsugu?	This much is no problem.	
+GN010	Shirotsugu?	Hmm, that's a problem.	
+GN011	Shirotsugu?	The real game starts now.	
+GN012	Shirotsugu?	Whoops. What do I do\nabout this?	
+GN013	Shirotsugu?	Whoa, a Limit Hand? You\ngot me there.	
+GN014	Shirotsugu?	Not bad.	
+GN015	Shirotsugu?	Yep, going smoothly.	
+GN016	Shirotsugu?	All right, I'm on a roll.	
+GN017	Shirotsugu?	That was a pretty good\nhand.	
+GN018	Shirotsugu?	My starting hand was good,\nthat's all.	
+GN019	Shirotsugu?	Ha ha ha! Limit Hand!	
+GN020	Shirotsugu?	This is taking a while.	
+GN021	Shirotsugu?	Is something wrong?	
+GN022	Shirotsugu?	I know you're thinking,\nbut please discard.	
+GR001	Shinji	Sorry, Ayanami.	
+GR002	Asuka	What are you doing,\nShinji, you idiot!	
+GR003	Shinji	Misato, I'm sorry!	
+GR004	Shinji?	I'm really sorry.	
+GR005	?	Sorry, Jean.	
+GR006	Rei	Why are you helping me?	
+GR007	Asuka	Don't get so smug,\nWondergirl!	
+GR008	?	Looks like I got\noutplayed.	
+GR009	?	Thank you.	
+GR010	?	Thank you.	
+GR011	Asuka	Thanks a lot,\nShinji, you idiot!	
+GR012	Asuka	Hah! That's the\ndifference in skill!	
+GR013	Asuka?	Sorry, Misato.	
+GR014	Asuka	Your own fault for\nspacing out!	
+GR015	Asuka	You look even dumber\nthan Shinji.	
+GR016	Misato	Sorry, Shinji.	
+GR017	Misato	Sorry, Rei.	
+GR018	Asuka	Misato, what are you\ndoing?!	
+GR019	Asuka	What?! You're just an\nold hag!	
+GR020	Misato?	Sorry, Jean.	
+GR021	?	Thank you. How sweet.	
+GR022	?	Hehe, thank you.	
+GR023	?	Grr, what a brat!	
+GR024	Misato & Nadia	Huh, not bad.\nThanks.	
+GR024_M	Misato	Huh, not bad.	
+GR024_N	Nadia	Thanks.	
+GR025	Nadia?	Jean, you're such\na klutz!	
+GR026	?	Sorry, Shinji.	
+GR027	?	Sorry, Rei.	
+GR028	Shinji?	Um, sorry.	
+GR029	Shinji	Sorry, Misato.	
+GR030	Jean	Nadia, don't be mad!	
+GR031	Marie	Sorry, big brother!	
+GR032	Marie	Are you mad, big sis?	
+GR033	Marie	B-big sis, your eyes\nare scary!	
+GR034	Marie	Thanks, Granny!	
+GR035	Marie	Nadia, you're such\na klutz!	
+GR036	Nadia	Jean, don't just\nspace out!	
+GR037	?	I'm sorry, Shinji.	
+GR038	?	Did I do something bad?	
+GR039	?	Too soft, Asuka.	
+GR040	Shinji?	Misato, are you mad?	
+GR041	?	How unpleasant...	
+GR042	?	Jean, you need to\npay attention.	
+GR043	?	You're a guy! Get your\nact together!	
+GR044	?	Was that a little\nchildish of me?	
+GR045	?	Well, that's to be\nexpected.	
+GR046	?	Hehe, I'm the stronger one.	
+GR047	?	You've got a ways to go.	
+GR048	?	Staring at me won't\nhelp you win.	
+GR049	?	Don't take it personally,\nShinji.	
+GR050	Kazumi?	Please don't take offense.	
+GR051	?	Hah! What are you\nso smug about?	
+GR052	Kazumi?	Oh, Misato, do try\nto keep up.	
+GR053	?	Nadia, calm down.	
+GR054	?	Do your best too, Jean.	
+GR055	Coach	You lack guts!	
+GR056	Coach	Stop daydreaming!	
+GR057	?	What? Pretty cheeky\nfor an old man!	
+GR058	?	Ugh, what a hothead!	
+GR059	?	You could go a little\neasier on me, you know.	
+GR060	Coach	If you're a man,\ncome at me!	
+GR061	?	Don't be down, Shinji.	
+GR062	Misato	Sorry, Rei.	
+GR063	Misato	Asuka, try to stay\na little calmer.	
+GR064	Misato	Oh, Ritsuko, you\ngot me good.	
+GR065	Asuka	Why do I have to lose?!	
+GR066	?	How kind. Thank you.	
+GR067	Shinji	Who needs Father...	
+GR068	Gendo	Forgive me, Rei.	
+GR069	?	Just you wait!	
+GR070	Gendo	Good work, Captain\nKatsuragi.	
+GR071	Gendo	You're only a child\nafter all.	
+GR072	Gendo	You're only a child\nafter all.	
+GR073	?	Sorry, Marie.	
+GR074	?	Sorry, Noriko.	unsure: name heard as "Noika"/"Raika"; took Noriko
+GR075	?	I suppose I should say\n"well done."	
+GR076	?	Oh, you're better than\nI thought.	
+GR077	Coach	Come at me harder!	
+GR078	Shinji?	Sorry, Ritsuko.	
+GR079	Shinji	Father, I'm sorry.	
+GR080	?	I'm sorry.	
+GR081	?	Thank you.	
+GR082	?	You look so meek, but\nyou're good!	
+GR083	?	I can't underestimate you.	
+GR084	Coach	Good, that's the spirit!	
+GR085	?	Goodbye, old woman.	unsure: "sayonara, baasan" or "paasan"; meaning of the joke unclear
+GR086	?	Commander Ikari...	unsure: models heard "ikari shire"/"ikaru shirei"/"ikari shiro"; took "Ikari shirei" (Commander Ikari), rest of line unclear
+GR087	?	I won't go easy on you\njust 'cause you're a kid!	
+GR088	?	That's how it's done!	
+GR089	?	Not bad, Asuka.	
+GR090	?	Sorry, but I'm the\ngenius here!	unsure: first word heard as "karei/karee" (curry?); guessed
+GR091	?	Don't let your guard down.	
+GR092	?	You're ten years too\nearly to beat me!	
+GR093	?	I'll show the Commander\na thing or two!	
+GR094	?	Sorry, Marie.	
+GR095	?	Still green, I see.	
+GR096	?	What's wrong, Miss Genius?	
+GR097	?	Oh, so even Kazumi\nmakes mistakes.	
+GR098	?	Want me to coach you?	
+GR099	?	Misato, that's mean.	
+GR100	?	How about that,\nCommander?	
+GR101	?	Sorry, Marie, King.	
+GR102	?	I didn't mean any harm.\nForgive me.	
+GR103	?	Impressive, for a kid.	
+GR104	?	Well, that was a letdown.	
+GR105	Marie?	Sorry, Coach.	
+GR106	?	You're nothing special.	
+GR107	?	Um, I'm sorry.	
+GR108	?	Marie, a game's a game.	
+GR109	?	Thank you, Noriko!	
+GR110	?	Huh, not bad!	
+GR111	?	Gee, sorry about that.	
+GR112	?	How do you like that!	
+GR113	?	Hmm, maybe I should've\nfolded.	
+GR114	?	S-sorry!	
+GR115	Marie	Lady, you're nice!	
+GR116	?	Big boobs or not,\nI win!	
+GR117	Marie	Sorry, big sis!	
+GR118	?	You're good...	
+GR119	Marie	Thanks, Granny!	
+GR120	Marie	Thanks, mister!	unsure: heard as "acchan"/"ojiichan"/"obacchan"; took "ojichan, angatone"
+GR121	?	I'm sorry, Marie.	
+GR122	Jung?	Grr, you got me, Noriko!	
+GR123	?	You've improved, Noriko.	
+GR124	Noriko	Coach, I did it!	
+GR125	Noriko	Don't underestimate me!	
+GR126	?	Sorry, Marie.	
+GR127	Jung	Noriko, you're as slow\nas ever.	
+GR128	Jung	Serves you right for\nspacing out, Kazumi.	
+GR129	Jung	I won't go easy on you\njust 'cause you're Coach!	
+GR130	?	You're good, but I'm\nthe one who'll win!	
+GR131	?	Whoa, scary, scary!	
+GR132	?	Sorry, Marie.	
+GR133	Kazumi	Noriko, pull yourself\ntogether.	
+GR134	Kazumi	Oh, Jung, are you off\nyour game?	
+GR135	Kazumi	Coach, I...	
+GR136	Kazumi	You won't win unless\nyou get serious.	
+GR137	Kazumi	Too bad for you.	
+GR138	Marie	I hate you, mister!	
+GR139	Coach	Takaya, I'm counting\non you!	
+GR140	Coach	Jung, is that the best\nyou can do?	
+GR141	Coach	Amano, pull yourself\ntogether!	
+GR142	?	You're exhausting.	
+GR143	?	Is this the best the\nCommander can do?	
+GR144	?	Forgive me, Marie.	
+GR145	?	Noriko, keep your eyes\non the game.	
+GR146	?	So "genius" is just\ntalk?	
+GR147	?	Luck alone won't win it.	
+GR148	Ritsuko	How pathetic.	
+GR149	Ritsuko?	Sorry, Commander Ikari.	unsure: heard as "Ikari shiru"/"ikari shiru"; took "Ikari shirei" (Commander Ikari)
+GR150	Gendo	I have no time for a\nchild's selfishness.	
+GR151	Gendo	This is hopeless.	
+GR152	?	Hmph. Not good.	
+GR153	Gendo	Not as good as I thought.	
+GR154	Gendo	You disappoint me.	
+GR155	?	What's wrong?	
+REI1	Rei	A wall of tiles. So many\ntiles. You take one in turn.\pBonus tile. Hidden bonus.\n1 Character means 2.\nEast means South.	
+REI2	Rei	Tanki wait. A thing there\nis only one of.\pRyuiiso. Green.\nThe green tiles.	
+REI21	Rei	The color green. I don't\nlike the color red.\pA hand made of a pair\nand melds.	
+REI3	Rei	Tsuiiso. Made by the\nhonor tiles.\pChinroto. Made by the\nterminal tiles.	
+REI31	Rei	What is 'ready'? The basics\nof mahjong.\pThirteen Orphans.\nA Limit Hand win.	
+REI4	Rei	I am a thirteen-sided wait.\nWhat is this wait?\pSo many waits. Where's\nthe win? Where's the win?\pWhere's the win?\nWhere's the win?	
+REI41	Rei	The shape of a kokushi\nforming. A win I can see.\pBut the hand feels\nscattered. Very strange.	
+REI5	Rei	The tile I'm waiting for\nwon't come out.\pThe kokushi is fading.\nI sense someone dealing in.	
+REI51	Rei	Who has it? The terminal.\nIkari... I win.	
+TT001	Shinji	I'm Shinji Ikari.	
+TT002	Shinji	Neon Genesis Evangelion:\nEva and Good Friends	
+TT003	Rei	I'm Rei Ayanami.	
+TT004	Rei	Neon Genesis Evangelion:\nEva and Good Friends	
+TT005	Asuka	I'm Asuka Langley Soryu.	
+TT006	Asuka	Neon Genesis Evangelion:\nEva and Good Friends	
+TT007	Misato	I'm Misato Katsuragi.	
+TT008	Misato	Neon Genesis Evangelion:\nEva and Good Friends	
+TT009	Nadia	I'm Nadia.	
+TT010	Nadia	Neon Genesis Evangelion:\nEva and Good Friends	
+TT011	Jean	I'm Jean Roque Raltique.	
+TT012	Jean	Neon Genesis Evangelion:\nEva and Good Friends	
+TT013	Marie	I'm Marie!	
+TT014	Marie	Neon Genesis Evangelion:\nEva and Good Friends	
+TT015	Noriko	I'm Noriko Takaya.	
+TT016	Noriko	Neon Genesis Evangelion:\nEva and Good Friends	
+TT017	Jung	I'm Jung Freud.	
+TT018	Jung	Neon Genesis Evangelion:\nEva and Good Friends	
+TT019	Kazumi	I'm Kazumi Amano.	
+TT020	Kazumi	Neon Genesis Evangelion:\nEva and Good Friends	
+TT021	Coach	I'm Koichiro Ohta.	
+TT022	Coach	Neon Genesis Evangelion:\nEva and Good Friends	
+TT023	Ritsuko	I'm Ritsuko Akagi.	
+TT024	Ritsuko	Neon Genesis Evangelion:\nEva and Good Friends	
+TT025	Gendo	I am Gendo Ikari.	
+TT026	Gendo	Neon Genesis Evangelion:\nEva and Good Friends	
+TT027	Shirotsugu?	I'm Shirotsugu.	unsure: "Shirotsugu" (Shirotsugu Lhadatt, Royal Space Force?) - not in the glossary; anime-whisper hears "Hirotsugu"
+TT028	Shirotsugu?	Neon Genesis Evangelion:\nEva and Good Friends	
+TT029	Toji	I'm Toji Suzuhara.	
+TT030	Toji	Neon Genesis Evangelion:\nEva and Good Friends	
+TT031	King	Rrowr, rrowr!	unsure: a cat/lion cry (King?), not a name
+TT032	King?	Neon Genesis Evangelion:\nEva and Good Friends	
+TT033	Kaji	I'm Ryoji Kaji.	
+TT034	Kaji	Neon Genesis Evangelion:\nEva and Good Friends	
+V01	?	Heh heh heh heh...	unsure: only one model hears a laugh; may be no speech
+V05	King	Rrowr!	
+V10	Shinji	Why me...?	
+V11	?	All right, let's go!	
+V12	?	Yes, here I go!	
+V13	?	OK!	
+V14	King	Rrowr? Rrowr? Rrowr?	unsure: models disagree (nya?/waa?); an animal cry
+V15	King	Rrowr, rrowr, rrowr!	
+V16	King	Rrowr, rrowr, rrowr!	
+V17	King	Rrowr!	
+V31	Jean?	Aww... It failed.	
+V32	Jean?	All right, one more time!	
+V33	?	Maybe I just don't have\nany talent...	
+V34	?	No way...	
+V35	?	I won't lose over this!	
+V36	?	I knew it. I just can't\ndo it.	
+V37	?	This is impossible.	
+V38	?	We're doing this again?	
+V39	?	That's right. It's\neasier this way.	
+V40	?	Sheesh, now what?	
+V41	?	All right! Let's go!	
+V42	?	I can't take this, geez.	

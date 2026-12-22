@@ -1,0 +1,21 @@
+movie	start	end	en
+OPEN1	1.48	5.64	The tiles in the wall.\nYou take one when your turn comes around.
+OPEN1	6.72	8.82	Bonus tile. Hidden bonus tile.
+OPEN1	9.78	13.68	When it's a one, it's the two.\nWhen it's East, it's South.
+OPEN1	14.90	18.24	A single wait.\nSomething there's only one of.
+OPEN1	20.14	23.10	Green tiles. The color green.
+OPEN1	24.44	25.76	I don't like the color red.
+OPEN1	27.24	30.42	All Honors.\nMade from honor tiles.
+OPEN1	31.74	35.56	All Terminals.\nMade from terminal tiles.
+OPEN1	37.02	40.74	Thirteen Orphans.\nA Limit Hand win.
+OPEN1	42.22	44.02	I am a thirteen-sided wait.
+OPEN1	45.22	46.34	What is this wait?
+OPEN1	47.16	53.64	Where is the win? Where is the win?\nWhere is the win? Where is the win?
+OPEN1	55.40	59.26	The shape of Thirteen Orphans.\nA win I can see.
+OPEN1	60.70	64.52	But my hand feels all scattered.\nVery strange.
+OPEN1	65.96	67.84	The shape of Thirteen Orphans is fading.
+OPEN1	69.60	70.74	Who has it?
+OPEN1	71.72	72.54	A terminal tile.
+OPEN1	74.84	76.92	Ikari... Win!
+OPEN1	f1162	f1172	[title1]
+OPEN1	f1172	f9999	[title2]

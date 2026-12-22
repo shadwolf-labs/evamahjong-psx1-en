@@ -1,0 +1,187 @@
+card	line	en	person	note
+01	1	Cast		J only: Evangelion cast (same text as card 01A). M,N,S_01 show the Gunbuster cast instead (same text and layout as card 01C, translated there)
+01	2	Neon Genesis Evangelion		
+01	3	Shinji  Megumi Ogata	1	
+01	4	Rei  Megumi Hayashibara	1	
+01	5	Asuka  Yuko Miyamura	1	
+01	6	Misato  Kotono Mitsuishi	1	
+01	7	Ritsuko  Yuriko Yamaguchi	1	
+01	8	Ryoji  Koichi Yamadera	1	
+01	9	Gendo  Fumihiko Tachiki	1	
+01	10	Toji  Tomokazu Seki	1	
+01A	1	Cast		same in M,N,S (only art and text position differ)
+01A	2	Neon Genesis Evangelion		
+01A	3	Shinji  Megumi Ogata	1	
+01A	4	Rei  Megumi Hayashibara	1	
+01A	5	Asuka  Yuko Miyamura	1	
+01A	6	Misato  Kotono Mitsuishi	1	
+01A	7	Ritsuko  Yuriko Yamaguchi	1	
+01A	8	Ryoji  Koichi Yamadera	1	
+01A	9	Gendo  Fumihiko Tachiki	1	
+01A	10	Toji  Tomokazu Seki	1	
+01B	1	Nadia: The Secret of Blue Water		same in M,N,S (only art and text position differ)
+01B	2	Nadia  Yoshino Takamori	1	
+01B	3	Jean  Noriko Hidaka	1	
+01B	4	Marie  Yuko Mizutani	1	
+01B	5	Electra  Rei Sakuma	1	
+01B	6	King  Toshiharu Sakurai	1	
+01C	1	Gunbuster		same in M,N,S (only art and text position differ)
+01C	2	Noriko  Noriko Hidaka	1	
+01C	3	Kazumi  Rei Sakuma	1	
+01C	4	Jung  Maria Kawamura	1	
+01C	5	Coach  Norio Wakamoto	1	
+01C	6	Narration  Tomokazu Seki	1	
+02	1	Sound Production		same in M,N,S (only art and text position differ); same text as card 02A
+02	2	Audio Tanaka		
+02	3	Audio Director  Hideyuki Tanaka	1	
+02	4	Recording Engineer  Osamu Ichikawa	1	
+02	5	Recording Assistant  Masatsugu Kokubu (?)	1	国分政嗣: reading uncertain (Kokubu/Kokubun; Masatsugu)
+02	6	Casting Cooperation  Nobue Yoshinaga (?)	1	好永伸恵: reading uncertain
+02	7	(Arts Vision)		
+02	8	Studio  Tavac		i.e. recording studio "Studio Tavac"
+02	9	Sound Effects  Two-Five  Koji Yoshimura (?)	1	吉村幸二: given name could also be Kouji/Yukiji
+02A	1	Sound Production		same in M,N,S (only art and text position differ); same text as card 02
+02A	2	Audio Tanaka		
+02A	3	Audio Director  Hideyuki Tanaka	1	
+02A	4	Recording Engineer  Osamu Ichikawa	1	
+02A	5	Recording Assistant  Masatsugu Kokubu (?)	1	国分政嗣: reading uncertain (Kokubu/Kokubun; Masatsugu)
+02A	6	Casting Cooperation  Nobue Yoshinaga (?)	1	好永伸恵: reading uncertain
+02A	7	(Arts Vision)		
+02A	8	Studio  Tavac		i.e. recording studio "Studio Tavac"
+02A	9	Sound Effects  Two-Five  Koji Yoshimura (?)	1	吉村幸二: given name could also be Kouji/Yukiji
+02B	1	Music  Shiro Sagisu	1	same in M,N,S (only art and text position differ)
+02B	2	Kohei Tanaka	1	
+02B	3	Hidetoshi Sato (?)	1	佐藤英敏: reading uncertain
+03	1	Key and In-between Animation Cooperation  Production I.G		same in M,N,S (text position differs; in N the company name is on its own line under the heading)
+03	2	Key Animation  Kyoji Asano	1	
+03	3	Yuriko Ikehara	1	
+03	4	Kyoko Imai	1	
+03	5	Miho Asaya (?)	1	浅谷美保: surname could be Asatani
+03	6	Akiko Nagashima	1	
+03	7	Rieko Nakai	1	
+03	8	Studio Deen	1	
+03	9	Studio Shaft	1	
+04	1	CG Cooperation		same in M,N,S (only art and text position differ)
+04	2	Production I.G		
+04	3	CG  Miki Sakuma	1	
+04	4	Makoto Furukawa	1	
+04	5	Production  Wataru Kurosawa	1	
+04	6	Adviser  Shinji Takagi	1	
+04	7	Product-in Tokyo (?)		company name プロダクトイン東京: official English form unknown
+04	8	CG  Miki Higuchi	1	
+05	1	Opening Animation		same in M,N,S (only art and text position differ); same text as card 05A
+05	2	Director  Hiroyuki Yamaga	1	
+05	3	Group TAC		
+05	4	Animation Director / Key Animation  Takeyuki Yanase	1	
+05	5	CG Director of Photography  Masahiro Ito	1	
+05A	1	Opening Animation		same in M,N,S (only art and text position differ); same text as card 05
+05A	2	Director  Hiroyuki Yamaga	1	
+05A	3	Group TAC		
+05A	4	Animation Director / Key Animation  Takeyuki Yanase	1	
+05A	5	CG Director of Photography  Masahiro Ito	1	
+05B	1	Production  Sumio Taguchi (?)	1	same in M,N,S (in S the roles are on separate lines above the names); 田口住雄: given-name reading uncertain
+05B	2	In-between Check  Ayako Okamoto	1	
+05B	3	In-between Animation  Takeshi Okoshi	1	
+05B	4	Genichiro Kondo	1	
+05B	5	Hitoshi Saiku (?)	1	細工斉: both parts uncertain (surname Saiku/Hosoku; given name Hitoshi or Sai)
+05B	6	Natsuko Suzuki	1	
+05B	7	Tomoyuki Abe	1	
+05B	8	Akira Takada	1	
+05C	1	Digital Paint / Photography		same in M,N,S (in S 編集助手 and its name are on separate lines)
+05C	2	Group TAC Digital Lab		
+05C	3	Tetsusuke Maruyama (?)	1	哲右: unusual given name, reading uncertain
+05C	4	Haruko Onishi	1	
+05C	5	Takahiro Ezure (?)	1	江連: surname reading uncertain (Ezure/Edure)
+05C	6	Setsuko Sato	1	
+05C	7	Naomi Seto	1	
+05C	8	Assistant Editor  Daiki Hatayama (?)	1	大樹: Daiki or Hiroki
+06	1	Ending Storyboard  Takeshi Mori	1	same in M,N,S (in N each role is on its own line above the name)
+06	2	Ending Key Animation  Isamu Imakake	1	
+06	3	Ending Art  Hiroshi Sasaki (?)	1	洋: Hiroshi/Yo
+06	4	Art (Noriko Story)  Seiji Sugawara	1	
+07	1	Production		same text in M,N,S; layout differs: in M,N,S "制作（株）タムタム" is one line and roles sit beside the names
+07	2	Tamtam Co., Ltd.		
+07	3	Programming		
+07	4	Jun Kanao (?)	1	淳: Jun/Atsushi/Makoto
+07	5	Yukihiro Kawano	1	
+07	6	Hiromitsu Suga	1	
+07	7	Sound		
+07	8	Shunichi Hanawa	1	
+07	9	Kiyotaka Sato	1	
+07A	1	Production		same text in M,N,S; layout differs as card 07; same text as card 07
+07A	2	Tamtam Co., Ltd.		
+07A	3	Programming		
+07A	4	Jun Kanao (?)	1	淳: Jun/Atsushi/Makoto
+07A	5	Yukihiro Kawano	1	
+07A	6	Hiromitsu Suga	1	
+07A	7	Sound		
+07A	8	Shunichi Hanawa	1	
+07A	9	Kiyotaka Sato	1	
+07B	1	Debugging  Ichiro Isobe	1	same text in M,N,S (in M and N roles are on separate lines above the names); デバック is the game's spelling (sic, = デバッグ)
+07B	2	Yasuyuki Sato	1	
+07B	3	Akira Takayama	1	
+07B	4	Tomohiro Yamano	1	
+07B	5	Katsushige Okamoto	1	
+07B	6	Michikatsu Nohara (?)	1	三智勝: unusual given name, reading uncertain
+07B	7	Special Thanks  Sayuri Yamada	1	
+08	1	DTP  Yurie Asakawa	1	same text in M,N,S (in M and S roles are on separate lines above the names); same text as card 08B
+08	2	Yasuji Sugimoto (?)	1	寧二: Yasuji/Neiji
+08	3	Package Design  Miyuki Suga (?)	1	菅: Suga/Kan
+08	4	Publicity / Advertising  Tsuyoshi Kato (?)	1	剛: Tsuyoshi/Takeshi/Go
+08	5	Kazuko Kanagawa	1	
+08	6	Mari Haruna	1	
+08	7	Internet  Kazutaka Soekawa (?)	1	添川和敬: reading uncertain
+08A	1	Production Coordinator		same text in M,N,S (in M roles are beside the names)
+08A	2	Kentaro Tokumichi (?)	1	徳道: Tokumichi/Tokudo
+08A	3	Noriko Miyamoto	1	
+08A	4	Shinya Yoshino	1	
+08A	5	Production Assistant		
+08A	6	Ken Ando (?)	1	健: Ken/Takeshi/Tsuyoshi
+08B	1	DTP  Yurie Asakawa	1	same text in M,N,S (layout as card 08); same text as card 08
+08B	2	Yasuji Sugimoto (?)	1	寧二: Yasuji/Neiji
+08B	3	Package Design  Miyuki Suga (?)	1	菅: Suga/Kan
+08B	4	Publicity / Advertising  Tsuyoshi Kato (?)	1	剛: Tsuyoshi/Takeshi/Go
+08B	5	Kazuko Kanagawa	1	
+08B	6	Mari Haruna	1	
+08B	7	Internet  Kazutaka Soekawa (?)	1	添川和敬: reading uncertain
+09	1	Original Character Design		same in M,N,S (only art and text position differ)
+09	2	Gunbuster		
+09	3	Haruhiko Mikimoto	1	
+09	4	Toshiyuki Kubooka	1	
+09	5	Nadia: The Secret of Blue Water		
+09	6	Neon Genesis Evangelion		
+09	7	Yoshiyuki Sadamoto	1	
+10	1	Planning / Director		same in M,N,S (only art and text position differ)
+10	2	Mariko Suga (?)	1	菅: Suga/Kan
+10	3	Production		or "Producer"
+10	4	Tomomi Nakamaru	1	
+11	1	Planning / Production	1	same in M,N,S (only art and logo/text position differ)
+11	2	GAINAX		GAINAX logo artwork, not text - keep as is
+11	3	http://www.gainax.co.jp/		URL, keep as is
+12	1	© GAINAX/Project Eva.・TV Tokyo		same in M,N,S (only art and text position differ); copyright notices - normally left untranslated apart from テレビ東京/総合ビジョン
+12	2	© 1998 GAINAX		
+12	3	© BANDAI・VICTOR・GAINAX		
+12	4	© 1989 NHK・Sogo Vision・TOHO		
+N06	1	Key Animation  Shoji Saeki	1	same in M,N,S (in S the role is on its own line)
+N06	2	Kazuhiro Takamura	1	
+N06	3	Shigeki Sunada (?)	1	砂田: Sunada/Sanada
+N06	4	Yusuke Yoshigaki (?)	1	芳垣: Yoshigaki/Hagaki
+N06	5	Naoya Furukawa (?)	1	尚哉: Naoya/Hisaya
+N06	6	Hiroyuki Imaishi	1	
+N06	7	Yo Yoshinari	1	
+N07	1	In-between Animation  Hisao Ishizaki (?)	1	same in M,N,S (in S the role is on its own line); 寿夫: Hisao/Toshio
+N07	2	Shinji Suetomi	1	
+N07	3	Takuro Takahashi	1	
+N07	4	Shuji Ono (?)	1	修次: Shuji/Osamuji
+N09	1	CG		same in M,N,S (only art and text position differ)
+N09	2	Eisuke Aoki	1	
+N09	3	Rie Ishizuka	1	
+N09	4	Miyuki Suga (?)	1	菅: Suga/Kan (same person as card 08)
+N09	5	Yasushi Kato (?)	1	泰: Yasushi/Tai/Yutaka
+N09	6	Masahiko Konishi	1	
+N10	1	Juichi Sakai (?)	1	same in M,N,S (only art and text position differ); 寿一: Juichi/Toshikazu/Hisakazu; no heading - continues the CG list of card N09 (?)
+N10	2	Hisako Sato (?)	1	寿子: Hisako/Toshiko
+N10	3	Toru Tamagawa	1	
+N10	4	Junko Miyamoto	1	
+N10	5	Masako Wada	1	
+N10	6	Screen Design  Yuki Ishikawa (?)	1	友紀: Yuki/Tomoki/Tomonori
