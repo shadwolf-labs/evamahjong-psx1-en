@@ -3,6 +3,8 @@
 An English fan translation of *Shinseiki Evangelion: Eva to Yukai na Nakama-tachi* (新世紀エヴァンゲリオン
 エヴァと愉快な仲間たち, Gainax 1998, SLPS-01485) for the Sony PlayStation, by **shadwolf-labs**.
 
+**Also known as:** Eva to Yukai na Nakama-tachi, Evangelion mahjong. **Platform:** PlayStation (PS1 / PSX).
+
 Shinji enters a mahjong tournament whose winner gets any wish granted, against the Evangelion cast and guests
 from *Nadia: The Secret of Blue Water* and *Gunbuster*.
 
