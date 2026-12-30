@@ -219,3 +219,8 @@
 - Checked in Beetle PSX: locked menu, unlocked menu (test disc with the lock test switched off), confirm screens for Shinji
   and Misato, character profile. Not checked: unlocking by actually finishing the three stories; a real console.
 - Files: "patched game 1.0.1 (story menu fixed)/" replaces "patched game 1.0.1/" (deleted). README.md has the new checksums.
+
+## 2026-12-29 - local git history synced with GitHub
+- 1.0.1 is published; local main was 2 commits behind and now matches GitHub (75148b2, tags v1.0 and v1.0.1). No files changed.
+- Then uploaded the newer CLAUDE.md rules (release patches, Redump) and this note; .gitignore now covers every
+  "patched game*" folder and the "Play Eva" .bat files.

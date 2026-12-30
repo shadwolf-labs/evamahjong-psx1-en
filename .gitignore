@@ -6,7 +6,8 @@
 *.xdelta
 *.xdelta.tmp
 /test_*/
-/patched game/
+/patched game*/
+/Play Eva*.bat
 # Anything extracted from the disc, and analysis output (dumps, screenshots, audio, transcripts)
 /work/
 /captures/
