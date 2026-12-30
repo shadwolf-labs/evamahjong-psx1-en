@@ -144,6 +144,71 @@ def erase(im, box, bgbox, tol=40, grow=1):
     return inpaint(im, m)
 
 
+def patch_fill(im, hole, source, r=4):
+    """Fill `hole` (bool array) on a patterned background by copying whole little pieces of the same pattern from
+    `source` (bool array of clean pixels), most-surrounded pixels first, so the pattern carries on (numpy only)."""
+    import numpy as np
+    a = np.array(im.convert("RGBA"))
+    rgb = a[..., :3].astype(np.float64)
+    hole = hole.copy()
+    known = source.copy()
+    H, W = hole.shape
+    k = 2 * r + 1
+    cand = [(y, x) for y in range(r, H - r) for x in range(r, W - r)
+            if source[y - r:y + r + 1, x - r:x + r + 1].all()]
+    pool = np.stack([rgb[y - r:y + r + 1, x - r:x + r + 1] for y, x in cand])
+    pos = np.array(cand)
+    conf = known.astype(np.float64)
+    while hole.any():
+        best, at = -1, None
+        for y, x in zip(*np.nonzero(hole)):
+            if not known[y - 1:y + 2, x - 1:x + 2].any():
+                continue
+            c = conf[y - r:y + r + 1, x - r:x + r + 1].sum()
+            if c > best:
+                best, at = c, (y, x)
+        y, x = at
+        sl = (slice(y - r, y + r + 1), slice(x - r, x + r + 1))
+        kn = known[sl]
+        d = ((pool[:, kn] - rgb[sl][kn]) ** 2).sum((1, 2)) / kn.sum()
+        d = d + 1.5 * np.hypot(pos[:, 0] - y, pos[:, 1] - x)          # prefer nearby pieces
+        q = pool[int(d.argmin())]
+        put = hole[sl]
+        rgb[sl][put] = q[put]
+        conf[sl][put] = best / k ** 2
+        known[sl] |= put
+        hole[sl] &= ~put
+    a[..., :3] = rgb.astype(np.uint8)
+    return Image.fromarray(a, "RGBA")
+
+
+def smooth_fill(im, box, ink=None, tol=18, grow=1, deg=4):
+    """Remove text from `box` on a plain shaded background: work out the shading from the text-free pixels and
+    repaint only the text with it. `ink((r, g, b))` says which colours are text (else: whatever doesn't fit the
+    shading). Nothing outside `box` changes, so keep the box inside the frame."""
+    import numpy as np
+    a = np.array(im.convert("RGBA"))
+    x, y, w, h = box
+    sub = a[y:y + h, x:x + w, :3].astype(np.float64)
+    v, u = np.mgrid[-1:1:h * 1j, -1:1:w * 1j]
+    A = np.stack([u ** i * v ** j for i in range(deg + 1) for j in range(deg + 1 - i)], -1).reshape(h * w, -1)
+    flat = sub.reshape(-1, 3)
+    ok = np.abs(flat - np.array(np.percentile(flat, 60, axis=0))).sum(1) < 90
+    if ink:
+        ok = ~np.array([bool(ink(tuple(c))) for c in flat.astype(int)])
+    for _ in range(1 if ink else 12):
+        fit = A @ np.linalg.lstsq(A[ok], flat[ok], rcond=None)[0]
+        if not ink:
+            ok = np.abs(fit - flat).sum(1) < tol
+    m = Image.fromarray((~ok * 255).astype(np.uint8).reshape(h, w), "L")
+    for _ in range(grow):
+        m = m.filter(ImageFilter.MaxFilter(3))
+    m = np.array(m) > 0
+    sub[m] = np.clip(fit.reshape(h, w, 3), 0, 255)[m]
+    a[y:y + h, x:x + w, :3] = sub.astype(np.uint8)
+    return Image.fromarray(a, "RGBA")
+
+
 def bands(m, box, gap=2, axis=0):
     """Runs of rows (axis 0) or columns (axis 1) inside box that hold mask pixels: [(start, end)] (end exclusive)."""
     x, y, w, h = box

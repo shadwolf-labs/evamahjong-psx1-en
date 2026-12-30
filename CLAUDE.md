@@ -21,6 +21,8 @@ so the AI5 tools are built here first and copied there.
 ## Ground rules
 - Never modify, move or rename the original .bin/.cue. Every test disc is a new copy (test_*/ folders).
 - Only translation-related changes to the game.
+- GPU packets we make (display list, DrawOTag): never more than 16 words each, or a real console loses the rest (black
+  box without letters, 1.0). Our emulators do not show this fault.
 - Must work on a real PlayStation and at different CD speeds: no emulator-only tricks; respect timing and memory.
   Check every new drawing hook in DuckStation as well as PCSX-Redux.
 - Names: Evangelion names as in the English releases of the TV series (Shinji Ikari, Asuka Langley Soryu,

@@ -154,3 +154,16 @@ expression evaluator 0x80017EC0; parameter list 0x80016374; block skip 0x800162E
   0x800277C4) -> SUBS.DAT word +12 = MOVSLICE. Data after the voice part of SUBS.DAT (now ~90 KB of the 128 KB
   at 0x800C0000; untouched during the movie, checked in a RAM dump).
 - Seen in Redux on test_pics14 (captures/open14): every line on time, the English title card, then the title.
+
+## GPU packet size (1.0.1, 2026-12-29)
+- A display-list packet may hold at most 16 words, the GPU's command buffer. While the GPU is busy (our black box) a real
+  console loses the words beyond it; PCSX-Redux and DuckStation forgive this. 1.0 packed up to 252 words (84 rectangles)
+  into one packet, so on an original PlayStation much of the text could be missing. EMIT now closes a packet after 15 words
+  (5 rectangles). That needs one more word per 5 rectangles; EMIT silently drops letters when the packet space is full, so
+  check the busiest text after any change.
+
+## Story select and Misato's route (2026-12-29)
+- Progress flags (numbers as in tools/mesdec.py): Jean 08 3b 13, Noriko 08 3b 17, Shinji 08 3b 1b, Misato 08 3b 1f. Misato = 1023 means
+  locked. MAIN.MES (0x32b2) sets it to 0 once Jean = 5, Noriko = 5 and Shinji = 4, i.e. all three stories are finished.
+- While locked the menu shows S_SEL1A-3A (three stories, small box), afterwards S_SEL1-4 (four stories).
+- pictext.patch_fill = fill on patterned wallpaper with pieces of the same pattern; smooth_fill = fill on shaded boxes.

@@ -8,7 +8,7 @@ An English fan translation of *Shinseiki Evangelion: Eva to Yukai na Nakama-tach
 Shinji enters a mahjong tournament whose winner gets any wish granted, against the Evangelion cast and guests
 from *Nadia: The Secret of Blue Water* and *Gunbuster*.
 
-**Current version: 1.0** (21 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.0.1** (29 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -48,7 +48,7 @@ The game is one data track. Apply the patch to the `.bin`, keep the `.cue` as it
 
 | Your copy (Redump) | Patch |
 |---|---|
-| `Shin Seiki Evangelion - Eva to Yukai na Nakamatachi (Japan).bin` (SLPS-01485) | `Shin.Seiki.Evangelion.-.Eva.to.Yukai.na.Nakamatachi.Japan.English.1.0.xdelta` |
+| `Shin Seiki Evangelion - Eva to Yukai na Nakamatachi (Japan).bin` (SLPS-01485) | `Shin.Seiki.Evangelion.-.Eva.to.Yukai.na.Nakamatachi.Japan.English.1.0.1.xdelta` |
 
 Apply the patch with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta patcher.
 Keep the patched file's name as `Shin Seiki Evangelion - Eva to Yukai na Nakamatachi (Japan).bin` (or edit the
@@ -64,7 +64,7 @@ After patching:
 
 | File | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
-| `.bin` (English 1.0) | 241,352,832 | A9EB0141 | 09d5ddfd5fd06c0eaca42fe2b829a687 | 47048d364c419fe10425f8e36714269584077553 |
+| `.bin` (English 1.0.1) | 241,352,832 | C295A269 | 299dd3c48425b990e11750f29e798569 | 25328d4cc1691dbd48426a6a1a5cfeb020e0f04c |
 
 The patched game is meant to run on a real PlayStation; it was tested in PCSX-Redux and DuckStation.
 
@@ -88,6 +88,15 @@ No game data is included in this repository. Put the Redump `.bin`/`.cue` in the
 
 [`NOTES.md`](NOTES.md) describes the game's formats (the AI5 engine's scripts, archive and pictures) and the
 techniques used; the English text is in [`script/en`](script/en).
+
+## Version history
+
+- **1.0.1** (2026-12-29): fixes voice subtitles that could show only a black
+  box with missing text on an original PlayStation. Apply this patch to the original Japanese disc, not to a disc
+  already patched with 1.0.
+- 1.0.1 also cleans up the story select menu (Misato's Story is no longer listed before it is unlocked; no smudges behind
+  the text) and the Play Voice button in the character profiles.
+- **1.0** (2026-12-21): first release.
 
 ## Credits
 

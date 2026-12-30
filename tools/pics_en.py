@@ -12,7 +12,7 @@ from PIL import Image, ImageFilter
 
 import paths
 import pics
-from pictext import column_fill, text_width, wrap, bands, clear, erase, inpaint, label, place, text_mask
+from pictext import column_fill, text_width, wrap, bands, clear, erase, inpaint, label, patch_fill, place, smooth_fill, text_mask
 
 SRC = os.path.join(paths.ROOT, "work", "pics")
 OUT = os.path.join(paths.ROOT, "work", "pics_en")
@@ -122,8 +122,27 @@ BLURBS = [["Jean doesn't get", "how girls feel.", "So Nadia...?"],
           ["Who's the beauty", "at Kaji and", "Misato's date?!"]]
 
 
+WALLPAPER = [(168, 200, 0), (216, 128, 40), (168, 144, 128), (120, 184, 128), (72, 136, 184), (160, 128, 104),
+             (208, 152, 0), (80, 192, 0), (24, 184, 184), (152, 152, 0)]
+
+
 def scenario_header(im):
-    im = erase(im, (196, 18, 112, 36), (196, 56, 112, 6), tol=30)
+    """The heading sits on busy wallpaper (the same in all 11 pictures, never without the heading), so the Japanese
+    is replaced with pieces of the clean wallpaper around it, not blurred away (1.0 left smudges)."""
+    import numpy as np
+    a = np.array(im)[..., :3].astype(int)
+    clean = np.zeros(a.shape[:2], bool)
+    for x0, y0, x1, y1 in ((186, 0, 320, 60), (192, 118, 312, 136), (190, 200, 320, 240)):
+        clean[y0:y1, x0:x1] = True
+    if a[118:136, 194:200].max(2).min() < 100:       # the confirm pictures have their box here
+        clean[60:200] = False
+    area = np.zeros_like(clean)
+    area[19:54, 194:312] = True
+    off = np.abs(a[:, :, None] - np.array(WALLPAPER)).sum(3).min(2) > 24
+    gold = (a[..., 2] < 30) & (np.abs(a[..., 0] - a[..., 1]) < 20) & (a[..., 0] != 152)
+    m = Image.fromarray(((area & (off | gold)) * 255).astype(np.uint8), "L").filter(ImageFilter.MaxFilter(3))
+    hole = (np.array(m) > 0) & area
+    im = patch_fill(im, hole, clean & ~hole)
     place(im, label("Choose", 16, **GOLD), (196, 18, 112, 18))
     place(im, label("a Story", 16, **GOLD), (196, 35, 112, 18))
     return im
@@ -134,7 +153,7 @@ def s_ket(name):
     """Story select, confirm: route name, 'Start the game with this story?', yes / no."""
     r = int(name[5]) - 1
     im = scenario_header(load(name))
-    im = erase(im, (199, 70, 108, 92), (199, 160, 108, 4), tol=30)
+    im = smooth_fill(im, (201, 68, 103, 92))
     place(im, label(ROUTES[r], 13, **ROUTEORANGE), (199, 71, 108, 16))
     place(im, label("Start the game", 13, **GREEN), (199, 88, 108, 16))
     place(im, label("with this story?", 13, **GREEN), (199, 104, 108, 16))
@@ -145,16 +164,17 @@ def s_ket(name):
 
 @edit("S_SEL1.B16", "S_SEL1A.B16", "S_SEL2.B16", "S_SEL2A.B16", "S_SEL3.B16", "S_SEL3A.B16", "S_SEL4.B16")
 def s_sel(name):
-    """Story select: route list (the selected one has markers either side) and that route's blurb."""
+    """Story select: route list (the selected one has markers either side) and that route's blurb. The A pictures are
+    the menu before Misato's story is unlocked (all three others finished): a smaller box with three stories."""
     r = int(name[5]) - 1
     im = scenario_header(load(name))
-    im = erase(im, (218, 66, 68, 54), (288, 104, 14, 12), tol=30)
-    for i, t in enumerate(ROUTES):
-        place(im, label(t, 12, maxw=68, **TEALYN), (218, 66 + 13 * i, 68, 14))
-    beige = lambda c: not (c[0] > 120 and c[0] >= c[1] - 8 and c[1] >= c[2] - 8 and c[0] - c[2] < 110)
-    im = inpaint(im, text_mask(im, (201, 142, 106, 48), beige, grow=1))
+    routes = ROUTES[:3] if name[6] == "A" else ROUTES
+    im = smooth_fill(im, (218, 66, 68, 3 + 13 * len(routes)))
+    for i, t in enumerate(routes):
+        place(im, label(t, 12, maxw=68, **TEALYN), (218, (67, 80, 94, 107)[i], 68, 14))
+    im = smooth_fill(im, (200, 144, 104, 48), ink=lambda c: c[0] < c[1] + 30)
     for i, t in enumerate(BLURBS[r]):
-        place(im, label(t, 13, maxw=108, **BLURB), (200, 142 + 16 * i, 108, 16))
+        place(im, label(t, 13, maxw=108, **BLURB), (200, 144 + 16 * i, 104, 16))
     return im
 
 
@@ -887,9 +907,9 @@ def syo_sel(name):
 def syo_bg(name):
     """Profile screen frame: the 'play voice' button (the round play icon stays)."""
     im = load(name)
-    red = lambda c: (c[0] > c[1] + 50 and c[0] > c[2] + 40) or (max(c) < 0x48 and c[0] > c[2] + 0x10)
-    im = inpaint(im, text_mask(im, (199, 88, 67, 24), red, grow=1))
-    place(im, label("Play Voice", 14, maxw=66, top=(0xE8, 0x80, 0x68), bottom=(0xC0, 0x60, 0x50), outline=(0x40, 0x20, 0x10)), (199, 89, 68, 22))
+    # the box above shows the same stripes with nothing on them: take the strip behind the text from there
+    im.paste(im.crop((199, 37, 266, 61)), (199, 92))
+    place(im, label("Play Voice", 14, maxw=66, top=(0xE8, 0x80, 0x68), bottom=(0xC0, 0x60, 0x50), outline=(0x40, 0x20, 0x10)), (199, 93, 68, 22))
     return im
 
 

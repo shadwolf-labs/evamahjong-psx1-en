@@ -202,3 +202,20 @@
 - Clean-up (user: "clean up any unneeded files, keep the patched game"): deleted test_pics14, captures/,
   work/movie_open1, work/audio, work/pics_en, work/release. Kept: the original .bin/.cue, "patched game/" (patched
   .bin/.cue, the .xdelta, checksums.txt), and work/disc, work/bind, work/pics, work/asr (needed to rebuild).
+
+## 2026-12-29 - 1.0.1: subtitles on an original PlayStation (released, see the next entry)
+- Same fault as a player reported for Macross VF-X 1.0 (black bar, letters missing). Cause and fix: NOTES.md "GPU packet size".
+  Changed: tools/voicesubs.py. On the disc: 1 disc sector (86166, SUBS.DAT); everything else is byte-identical to 1.0.
+- Checked: the old and new drawing code give the same rectangles for 471 texts, and nothing is dropped.
+- Played in Beetle PSX changed to lose overflowing words as a console does (title call and menus: 160 screens (only the title call had a voice subtitle; match reactions not reached)): 1.0 lost 2,300
+  words and 2 screens differed; 1.0.1 lost none and every screen is identical to 1.0 in a normal emulator.
+- Not checked: a real console; PCSX-Redux and DuckStation with 1.0.1.
+- New: patched game 1.0.1/ (disc), patched game 1.0.1/Shin.Seiki.Evangelion.-.Eva.to.Yukai.na.Nakamatachi.Japan.English.1.0.1.xdelta.
+
+## 2026-12-29 (later) - 1.0.1: story select pictures redone (user: good; released 2026-12-29)
+- User noticed four stories in the English menu against three in Japanese. S_SEL1A-3A wrongly listed Misato's Story; fixed.
+  Smudges behind the text cleaned in all 11 S_SEL/S_KET pictures, and in SYO_BG (Play Voice button).
+- Only those 12 pictures changed: 493 sectors differ from the first 1.0.1 disc. Patch rebuilds the disc exactly (MD5 299dd3c48425b990e11750f29e798569).
+- Checked in Beetle PSX: locked menu, unlocked menu (test disc with the lock test switched off), confirm screens for Shinji
+  and Misato, character profile. Not checked: unlocking by actually finishing the three stories; a real console.
+- Files: "patched game 1.0.1 (story menu fixed)/" replaces "patched game 1.0.1/" (deleted). README.md has the new checksums.
